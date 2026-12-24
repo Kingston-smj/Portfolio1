@@ -30,3 +30,6 @@ styled-system/
 # ---- Exported/generated images that shouldn't be committed ----
 *.psd
 *.ai
+
+# ---- Local planning export ----
+personal-website-project-planning.json
