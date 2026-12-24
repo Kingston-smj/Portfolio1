@@ -23,6 +23,10 @@ desktop.ini
 node_modules/
 .vercel
 
+# ---- Build output & Panda CSS generated files ----
+dist/
+styled-system/
+
 # ---- Exported/generated images that shouldn't be committed ----
 *.psd
 *.ai

@@ -5,13 +5,13 @@
         </clipPath>
     </defs>
     <g clip-path="url(#clip)">
-        <image id="img1" href="assets/projects/timetablegen/1.png" width="400" height="250" preserveAspectRatio="xMidYMid slice">
+        <image id="img1" href="timetablegen/1.png" width="400" height="250" preserveAspectRatio="xMidYMid slice">
             <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.3;0.33" dur="8s" repeatCount="indefinite" begin="0s" />
         </image>
-        <image id="img2" href="assets/projects/timetablegen/2.png" width="400" height="250" preserveAspectRatio="xMidYMid slice" opacity="0">
+        <image id="img2" href="timetablegen/2.png" width="400" height="250" preserveAspectRatio="xMidYMid slice" opacity="0">
             <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.33;0.66" dur="8s" repeatCount="indefinite" begin="0s" />
         </image>
-        <image id="img3" href="assets/projects/timetablegen/3.png" width="400" height="250" preserveAspectRatio="xMidYMid slice" opacity="0">
+        <image id="img3" href="timetablegen/3.png" width="400" height="250" preserveAspectRatio="xMidYMid slice" opacity="0">
             <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.66;1" dur="8s" repeatCount="indefinite" begin="0s" />
         </image>
         <!-- Simplified logic for the demo; in a real loop of 8, the timing would be 1/8th intervals. 

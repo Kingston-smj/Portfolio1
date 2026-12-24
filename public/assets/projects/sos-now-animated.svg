@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-labelledby="sn-title sn-desc">
+  <title id="sn-title">SOS Now preview</title>
+  <desc id="sn-desc">Looping re-creation of the SOS Now incident reporting app: a phone lists nearby incidents while map pins pulse and an alert slides in.</desc>
+  <style>
+    .sn-ui { font-family: system-ui, -apple-system, sans-serif; }
+    .sn-mono { font-family: ui-monospace, monospace; }
+    .sn-pin-ring {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: sn-ping 2.6s ease-out infinite;
+    }
+    .sn-pin-ring.delay { animation-delay: 1.3s; }
+    @keyframes sn-ping {
+      0% { transform: scale(0.6); opacity: 0.65; }
+      75%, 100% { transform: scale(2.1); opacity: 0; }
+    }
+    .sn-card-1 { animation: sn-card 7s ease-in-out infinite; }
+    .sn-card-2 { animation: sn-card 7s ease-in-out infinite; animation-delay: 1.4s; }
+    @keyframes sn-card {
+      0%, 8% { opacity: 0; transform: translateY(5px); }
+      16%, 86% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(-3px); }
+    }
+    .sn-alert { animation: sn-alert 7s ease-in-out infinite; }
+    @keyframes sn-alert {
+      0%, 38% { opacity: 0; transform: translateX(14px); }
+      47%, 86% { opacity: 1; transform: translateX(0); }
+      96%, 100% { opacity: 0; transform: translateX(6px); }
+    }
+    .sn-plus { animation: sn-plus 2.8s ease-in-out infinite; }
+    @keyframes sn-plus {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sn-pin-ring { animation: none; opacity: 0.25; }
+      .sn-card-1, .sn-card-2, .sn-alert { animation: none; opacity: 1; transform: none; }
+      .sn-plus { animation: none; }
+    }
+  </style>
+
+  <rect width="400" height="250" rx="18" fill="#fbf1eb"/>
+  <g stroke="#eddcd2" stroke-width="1" fill="none" opacity=".8">
+    <path d="M20 40h70v36h46v50"/>
+    <path d="M0 164h86v44h52"/>
+    <path d="M330 30v58h44v52"/>
+    <path d="M296 206h68"/>
+    <path d="M50 0v34M100 208v42M354 0v30"/>
+  </g>
+
+  <!-- left map pin -->
+  <g transform="translate(64 116)">
+    <circle class="sn-pin-ring" r="20" fill="none" stroke="#cc5a48" stroke-width="1.5"/>
+    <circle r="12" fill="#cc5a48"/>
+    <path d="M0 -4.5a4.2 4.2 0 0 0-4.2 4.2c0 3 4.2 7.2 4.2 7.2s4.2-4.2 4.2-7.2A4.2 4.2 0 0 0 0-4.5z" fill="#ffffff"/>
+    <circle cy="0" r="1.6" fill="#cc5a48"/>
+    <text class="sn-mono" y="30" font-size="6.4" text-anchor="middle" letter-spacing=".12em" fill="#b05a4b">LIVE REPORT</text>
+  </g>
+
+  <g transform="translate(64 64)">
+    <circle class="sn-pin-ring delay" r="14" fill="none" stroke="#2f6fa5" stroke-width="1.3"/>
+    <circle r="8" fill="#2f6fa5"/>
+    <circle r="2.4" fill="#ffffff"/>
+  </g>
+
+  <!-- alert toast -->
+  <g class="sn-alert">
+    <rect x="270" y="88" width="116" height="46" rx="12" fill="#1c1e24" stroke="#363a44"/>
+    <circle cx="286" cy="104" r="7" fill="#cc5a48"/>
+    <path d="M283 104a3 3 0 1 1 6 0c0 2.2-3 4.6-3 4.6s-3-2.4-3-4.6z" fill="#ffffff"/>
+    <text class="sn-ui" x="299" y="104" font-size="8.5" font-weight="600" fill="#f6f2ec">Alert nearby</text>
+    <text class="sn-ui" x="299" y="117" font-size="7" fill="#aeb2bc">Ikeja · 2.4 km away</text>
+  </g>
+
+  <!-- phone -->
+  <rect x="150" y="8" width="148" height="234" rx="26" fill="#1b1d22"/>
+  <rect x="156" y="14" width="136" height="222" rx="20" fill="#fdf9f6"/>
+  <rect x="204" y="17" width="40" height="6" rx="3" fill="#1b1d22"/>
+
+  <text class="sn-ui" x="166" y="34" font-size="7.5" font-weight="600" fill="#3c3f47">9:41</text>
+  <circle cx="274" cy="31" r="1.6" fill="#3c3f47"/>
+  <circle cx="268" cy="31" r="1.6" fill="#3c3f47"/>
+  <rect x="258" y="28" width="8" height="5" rx="1" fill="none" stroke="#3c3f47" stroke-width="1"/>
+
+  <circle cx="170" cy="53" r="8" fill="#cc5a48"/>
+  <path d="M170 48.5a4 4 0 0 0-4 4c0 2.8 4 6.5 4 6.5s4-3.7 4-6.5a4 4 0 0 0-4-4z" fill="#ffffff"/>
+  <text class="sn-ui" x="182" y="56.5" font-size="11" font-weight="700" fill="#1b1d22">SOS Now</text>
+  <text class="sn-ui" x="166" y="68" font-size="6.6" fill="#91867e">Report · Browse · Alert</text>
+
+  <g class="sn-card-1">
+    <rect x="164" y="78" width="120" height="48" rx="9" fill="#ffffff" stroke="#f0ddd4"/>
+    <rect x="172" y="86" width="26" height="26" rx="6" fill="#fbe2d8"/>
+    <path d="M180 103l5-7 3.5 4 2.5-2.5 4 5.5z" fill="#cc5a48"/>
+    <circle cx="184" cy="92" r="2.3" fill="#e8a48d"/>
+    <text class="sn-ui" x="206" y="94" font-size="8" font-weight="600" fill="#23262c">Road accident</text>
+    <text class="sn-ui" x="206" y="105" font-size="6.8" fill="#7a746e">Ikeja, Lagos</text>
+    <text class="sn-mono" x="206" y="116" font-size="5.8" fill="#b7ada5">2 min ago</text>
+    <rect x="258" y="86" width="20" height="11" rx="5.5" fill="#fbe2d8"/>
+    <text class="sn-ui" x="263" y="93.5" font-size="5.8" font-weight="600" fill="#b44d3e">New</text>
+  </g>
+
+  <g class="sn-card-2">
+    <rect x="164" y="130" width="120" height="44" rx="9" fill="#ffffff" stroke="#f0ddd4"/>
+    <rect x="172" y="138" width="24" height="24" rx="6" fill="#e6eff8"/>
+    <circle cx="184" cy="148" r="4" fill="none" stroke="#2f6fa5" stroke-width="1.3"/>
+    <path d="M184 144.5v3.7l2.3 1.6" fill="none" stroke="#2f6fa5" stroke-width="1.2" stroke-linecap="round"/>
+    <text class="sn-ui" x="204" y="145" font-size="8" font-weight="600" fill="#23262c">Fight reported</text>
+    <text class="sn-ui" x="204" y="156" font-size="6.8" fill="#7a746e">Yaba · 8 min ago</text>
+    <text class="sn-mono" x="204" y="166" font-size="5.8" fill="#b7ada5">0.9 km away</text>
+  </g>
+
+  <rect x="164" y="184" width="120" height="38" rx="10" fill="#f4ede8"/>
+  <circle cx="184" cy="203" r="8" fill="none" stroke="#b8aca3" stroke-width="1.2"/>
+  <circle cx="207" cy="203" r="8" fill="none" stroke="#b8aca3" stroke-width="1.2"/>
+  <g class="sn-plus">
+    <circle cx="224" cy="196" r="12" fill="#cc5a48"/>
+    <path d="M224 190v12M218 196h12" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <circle cx="260" cy="203" r="8" fill="none" stroke="#b8aca3" stroke-width="1.2"/>
+</svg>
